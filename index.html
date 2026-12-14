@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>cadastros.com</title>
+</head>
+<body>
+    <!--titulo principal-->
+    <h1 class="titulo-p">SEJA BEM VINDO(A)</h1>
+    <!--formulario do cadastro-->
+    <div class="tela-conteiner">
+
+            <form class="pg" method="POST">
+                <!--titulo do formulario-->
+                <h3 class="titulo1">CADASTRAR-SE</h3>
+                <p>#Coloque suas <strong>informações pessoais</strong> logo abaixo para realizar seu <strong>cadastro</strong>.</p>
+
+                <label for="username">Nome:</label>
+                <input type="text" id="username" name="username" placeholder="Digite seu nome completo." required ><br>
+
+                <label for="password">Senha:</label>
+                <input type="password" id="password" name="password" placeholder="Crie uma senha." required><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Digite seu email." required><br>
+
+                <label class="genero" for="genero">Gênero:</label>
+                <select id="genero" name="genero" required>
+                    <option value="">Selecione</option>
+                    <option value="masculino">Masculino</option>
+                    <option value="feminino">Feminino</option>
+                    <option value="outro">prefiro não informar</option>
+                </select>
+                <!--botao de cadastrar-->
+                <input class="botao1" type="submit" value="cadastrar">
+
+            </form>
+            <!--fim do formulario-->
+        </div>
+        <!--fim do container-->
+    </body>
+</html>
